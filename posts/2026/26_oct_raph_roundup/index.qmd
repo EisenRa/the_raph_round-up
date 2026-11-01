@@ -1,0 +1,175 @@
+---
+title: "The Raph Round-up: October 2026"
+author: "Raphael Eisenhofer"
+date: "2026-11-01"
+categories: [monthly]
+image: "photos/fotm_thumbnail.jpg"
+lightbox: true
+---
+
+Welcome to the 2026 autumn edition of the round-up. From local parks to northern Sweden, I hope you enjoy these snapshots of the forest winding down for the coming winter.
+
+### Granö (autumn comes early here)
+
+Earlier in the month we returned to [Granö beckasin](https://granobeckasin.com/) in northern Sweden, which has a latitude of 64.2° (by comparison Copenhagen is 55.6°, and Wellington is only -41.2°!). You'd nearly be at Antarctica if you were at the southern hemisphere equivalent latitude. We visited in [winter over two years ago]() and really loved the place, so decided to come back to see the landscape when it wasn't smothered in snow. Conifers tend to dominate the forests up here, though aspens eke out a living through some [cool adaptations](https://en.wikipedia.org/wiki/Aspen). We arrived just in time to see the aspens shedding their final leaves as they slow down for the coming snow:
+
+::: {layout-ncol="2"}
+![Falling\
+© 2026.](photos/grano1.jpg){group="grano"}
+
+![Aspen\
+© 2026.](photos/grano3.jpg){group="grano"}
+:::
+
+::: {layout-ncol="1"}
+![Among the conifers\
+© 2026.](photos/grano2.jpg){group="grano"}
+:::
+
+::: {layout-ncol="1"}
+![Autumn's last leaves (2026 edition)\
+© 2026.](photos/grano4.jpg){group="grano" width="50%"}
+:::
+
+We also had an absolutely beautiful misty sunrise at the river on one of the days:
+
+::: {layout-ncol="2"}
+![Dawn\
+© 2026.](photos/grano5.jpg){group="grano"}
+
+![Untitled #1\
+© 2026.](photos/grano6.jpg){group="grano"}
+:::
+
+::: {layout-ncol="2"}
+![Untitled #2\
+© 2026.](photos/grano7.jpg){group="grano"}
+
+![Fallen\
+© 2026.](photos/grano8.jpg){group="grano"}
+:::
+
+::: {layout-ncol="1"}
+![Enshrouded\
+© 2026.](photos/grano9.jpg){group="grano"}
+:::
+
+::: {layout-ncol="1"}
+![Sunrise\
+© 2026.](photos/grano10.jpg){group="grano" width="50%"}
+:::
+
+And a multiple exposure:
+
+::: {layout-ncol="1"}
+![Autumn abstract © 2026.](photos/grano11.jpg){group="grano"}
+:::
+
+### A misty morning in Dyrehaven
+
+Closer to home we also had mist forecast one morning, so I decided to head out early to capture my favourite local park enshrouded:
+
+::: {layout-ncol="3"}
+![Isolated\
+© 2026.](photos/dyre1.jpg){group="dyrehaven"}
+
+![Rays #1\
+© 2026.](photos/dyre2.jpg){group="dyrehaven"}
+
+![Rays #2\
+© 2026.](photos/dyre3.jpg){group="dyrehaven"}
+:::
+
+::: {layout-ncol="1"}
+![The stage is set\
+© 2026.](photos/dyre4.jpg){group="dyrehaven"}
+:::
+
+When there is dew, spider webs really pop out -- I saw hundreds this morning, and must apologise for any webs I've disturbed unknowingly in the past:
+
+::: {layout-ncol="1"}
+![Dew\
+© 2026.](photos/dyre5.jpg){group="small" width="\"50%"}
+:::
+
+And some cool critters:
+
+::: {layout-ncol="2"}
+![Eurasian wren. \
+© 2026.](photos/dyre6.jpg){group="dyrehaven"}
+
+![Great tit.\
+© 2026.](photos/dyre7.jpg){group="dyrehaven"}
+:::
+
+::: {layout-ncol="3"}
+![Moody deer #1\
+© 2026.](photos/dyre8.jpg){group="dyrehaven"}
+
+![Moody deer #2\
+© 2026.](photos/dyre9.jpg){group="dyrehaven"}
+
+![Spirit of the forest\
+© 2026.](photos/dyre10.jpg){group="dyrehaven"}
+:::
+
+### A favourite tree
+
+There's a black walnut tree close to where I live, here's how it looks in autumn:
+
+::: {layout-ncol="3"}
+![Multiple exposure\
+© 2026.](photos/walnut1.jpg){group="walnut"}
+
+![Framed\
+© 2026.](photos/walnut2.jpg){group="walnut"}
+
+![ICM\
+© 2026.](photos/walnut3.jpg){group="walnut"}
+:::
+
+::: {layout-ncols="1"}
+![Fisheye\
+© 2026.](photos/walnut4.jpg){group="walnut"}
+:::
+
+### Other autumn scenes
+
+::: {layout-ncol="2"}
+![Morning forest\
+© 2026.](photos/other1.jpg){group="other"}
+
+![Evening forest\
+© 2026.](photos/other2.jpg){group="other"}
+:::
+
+::: {layout-ncol="2"}
+![Autumn reflections #1\
+© 2026.](photos/other3.jpg){group="other"}
+
+![Autumn reflections #2\
+© 2026.](photos/other4.jpg){group="other"}
+:::
+
+### Photo of the month
+
+Simple composition – excellent conditions.
+
+![Misty mirror\
+© 2026.](photos/fotm.jpg)
+
+### Interesting things I've read/watched
+
+[Fencing off Ideas: Enclosure & the Disappearance of the Public Domain](https://cooperative-individualism.org/boyle-james_fencing-off-ideas-2002-spring.pdf). Excellent article from 2002 about the expansion of intellectual property.
+
+Richard McElreath is a great communicator, and is [releasing the lectures](https://www.youtube.com/watch?v=ZYSvULPoUXM) from his evolutionary biology course ("*Darwin was a nepo baby*").
+
+I've just uploaded [A Series of Moments (part 2)](https://fair.tube/w/w4cYktGkeDxdSf342pjX2d): a series of 5 second video clips from our trip back to the southern hemisphere earlier in the year.
+
+Pretty [based video](https://www.youtube.com/watch?v=-TBtp1ARBAo) which explains why Star Trek is pretty damn cool (and relevant to our lives).
+
+Loved this [documentary by Vincent Verzat](https://www.youtube.com/watch?v=xti9JGq5tlY). He documents his experience of getting closer to nature, and shows that positive change for the environment can come from engaging more with your community.
+
+An absolutely amazing [thru hike series](https://www.youtube.com/watch?v=ww17-lnQgzU). Cinematic storytelling that inspires you to get out into nature. Here's also [an interview](https://thetrek.co/quicksand-record-snow-and-why-walking-800-miles-was-the-quick-part-of-making-hayduke-docuseries/?ref=slider) with a couple of the creators about the series.
+
+[The Good Thing About Hard Things](https://calnewport.com/the-good-thing-about-hard-things/). This definitely resonated with me, as at work I've recently dived into a new code base (and programming language). By engaging (and embracing the friction) I've learned so much more than I would had I used a bullshit text extruder.
