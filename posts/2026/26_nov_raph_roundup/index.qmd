@@ -1,0 +1,164 @@
+---
+title: "The Raph Round-up: November 2026"
+author: "Raphael Eisenhofer"
+date: "2026-12-03"
+categories: [monthly]
+image: "photos/fotm_thumbnail.jpg"
+lightbox: true
+---
+
+From colour to greyscale, November marks the start of hibernation for many of Denmark's trees. I'm happy to have taken some time to witness this transition, and hope you enjoy the photographs.
+
+### Autumn in the local parks
+
+Some snaps from a couple of parks within walking distance of where I live:
+
+::: {layout-ncol="2"}
+![Autumn reflection\
+© 2026.](photos/autumn1.jpg){group="autumn"}
+
+![Yellow\
+© 2026.](photos/autumn2.jpg){group="autumn"}
+:::
+
+::: {layout-ncol="2"}
+![Look up\
+© 2026.](photos/autumn3.jpg){group="autumn"}
+
+![Different stages\
+© 2026.](photos/autumn4.jpg){group="autumn"}
+:::
+
+::: {layout-ncol="2"}
+![Autumn ICM #1\
+© 2026.](photos/autumn5.jpg){group="autumn"}
+
+![Autumn gold\
+© 2026.](photos/autumn6.jpg){group="autumn"}
+:::
+
+::: {layout-ncol="1"}
+![Shadows of our former selves\
+© 2026.](photos/autumn7.jpg){group="autumn" width="50%"}
+:::
+
+::: {layout-ncol="1"}
+![Autumn ICM #2\
+© 2026.](photos/autumn8.jpg){group="autumn"}
+:::
+
+### Misty mornings
+
+We had a couple of misty mornings at the start of November:
+
+::: {layout-ncol="2"}
+![Carlsberg\
+© 2026.](photos/cph1.jpg){group="cph"}
+
+![Crepuscular\
+© 2026.](photos/cph2.jpg){group="cph"}
+:::
+
+And on a separate morning, we also had frost -- giving a cold touch to the warm autumn leaves:
+
+::: {layout-ncol="2"}
+![Fire and ice\
+© 2026.](photos/mist1.jpg){group="misty"}
+
+![Misty monday\
+© 2026.](photos/mist2.jpg){group="misty"}
+:::
+
+::: {layout-ncol="1"}
+![Look down\
+© 2026.](photos/mist3.jpg){group="misty"}
+:::
+
+::: {layout-ncol="2"}
+![Spiders and cyclists\
+© 2026.](photos/mist4.jpg){group="misty"}
+
+![Moody monday\
+© 2026.](photos/mist5.jpg){group="misty"}
+:::
+
+### Spider webs unveiled
+
+Another thing that struck me about mist was how it makes the usually invisible visible:
+
+::: {layout-ncol="2"}
+![Droplets\
+© 2026.](photos/spider1.jpg){group="spider"}
+
+![Captured leaves\
+© 2026.](photos/spider2.jpg){group="spider"}
+:::
+
+::: {layout-ncols="1"}
+![Enwebbed\
+© 2026.](photos/spider3.jpg){group="spider"}
+:::
+
+### Autumn in the forest
+
+I also spent a bit of time in the local forest, Dyrehaven. A silver lining in shorter days is that sunsets and sunrises are at more reasonable times:
+
+::: {layout-ncol="2"}
+![Departure\
+© 2026.](photos/forest1.jpg){group="forest"}
+
+![Sunset splendour\
+© 2026.](photos/forest2.jpg){group="forest"}
+:::
+
+::: {layout-ncol="1"}
+![Sunrise splendour\
+© 2026.](photos/forest3.jpg){group="forest"}
+:::
+
+::: {layout-ncol="2"}
+![Sunset stroll\
+© 2026.](photos/forest4.jpg){group="forest"}
+
+![Forest view\
+© 2026.](photos/forest5.jpg){group="forest"}
+:::
+
+::: {layout-ncol="1"}
+![Nuthatch preparing for winter\
+© 2026.](photos/forest6.jpg){group="forest"}
+:::
+
+::: {layout-ncol="2"}
+![Spirit of the forest #1\
+© 2026.](photos/forest7.jpg){group="forest"}
+
+![Spirit of the forest #2\
+© 2026.](photos/forest8.jpg){group="forest"}
+:::
+
+### Outro
+
+I alluded to greyscale in the introduction:
+
+![November November\
+© 2026.](photos/outro1.jpg){group="outro"}
+
+![Farewell sun © 2026.](photos/outro2.jpg){group="outro"}
+
+### Photo of the month
+
+A misty morning in Dyrehaven with sunlight.
+
+![Forest glade\
+© 2026.](photos/fotm.jpg)
+
+### Interesting things I've read/watched
+
+Saw 'You Can See Everything' in the cinema. Definitely worth checking out, probably my film of the year so far!
+
+[From Linux to Wikipedia: How Volunteers Build the Internet](https://thereader.mitpress.mit.edu/from-linux-to-wikipedia-how-volunteers-build-the-internet/)
+
+[In Defense of Roundup©](https://fieldquestions.com/2026/02/20/in-defense-of-roundup/)
+
+[Microsoft just gave us the perfect name for AI thieves: Kyle](https://ketanjoshi.co/2026/11/02/microsoft-just-gave-us-the-perfect-name-for-ai-thieves-kyle/)
